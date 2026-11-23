@@ -229,6 +229,26 @@ Experienced with AWS and Azure environments, containerized workloads, Kubernetes
 
 ---
 
+## Technical Resource
+
+<div align="center">
+
+### 📚 DevOps Cheatsheets
+
+A technical knowledge hub covering DevOps, Cloud, Kubernetes, SRE, Platform Engineering and DevSecOps.
+
+70+ topic-based cheatsheets, practical commands, concepts and interview preparation resources — from fundamentals to advanced engineering topics.
+
+<a href="https://devops.atrivedi.online/">
+<img src="https://img.shields.io/badge/Explore_DevOps_Cheatsheets-539BF5?style=for-the-badge&logo=readthedocs&logoColor=white" />
+</a>
+
+<br>
+
+**Linux · AWS · Azure · Docker · Kubernetes · Terraform · CI/CD · Observability · DevSecOps · AIOps**
+
+</div>
+
 ---
 
 ## Certifications
