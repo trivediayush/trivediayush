@@ -52,53 +52,6 @@
 
 <div align="center">
 
-### Featured Work
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/trivediayush/cloud-native-platform-gitops">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=trivediayush&repo=cloud-native-platform-gitops&bg_color=0F172A&title_color=2DD4BF&icon_color=F59E0B&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="AWS EKS GitOps Platform" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/trivediayush/golden-ami">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=trivediayush&repo=golden-ami&bg_color=0F172A&title_color=2DD4BF&icon_color=F59E0B&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="Golden-AMI AWS" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/trivediayush/Terraform-AWS-Setup">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=trivediayush&repo=Terraform-AWS-Setup&bg_color=0F172A&title_color=2DD4BF&icon_color=F59E0B&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="Terraform AWS Setup" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/trivediayush/devsecops-ci-pipeline">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=trivediayush&repo=devsecops-ci-pipeline&bg_color=0F172A&title_color=2DD4BF&icon_color=F59E0B&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="DevSecOps CI Pipeline" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/trivediayush/AWS-Cost-Analytics-and-FinOps-Dashboard">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=trivediayush&repo=AWS-Cost-Analytics-and-FinOps-Dashboard&bg_color=0F172A&title_color=2DD4BF&icon_color=F59E0B&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="AWS Cost Analytics & FinOps" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/trivediayush/fastapi-deploy-pipeline">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=trivediayush&repo=fastapi-deploy-pipeline&bg_color=0F172A&title_color=2DD4BF&icon_color=F59E0B&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="FastAPI Deployment Pipeline" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-</div>
-
----
-
-<div align="center">
-
 ### Tools & Ecosystem
 
 <br />
@@ -143,37 +96,50 @@
 
 <div align="center">
 
-### GitHub Overview
+### Featured Work
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=trivediayush&show_icons=true&bg_color=0F172A&title_color=2DD4BF&icon_color=F59E0B&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="Ayush Trivedi GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=trivediayush&layout=compact&bg_color=0F172A&title_color=2DD4BF&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="Top Languages" />
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/trivediayush/cloud-native-platform-gitops">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=trivediayush&repo=cloud-native-platform-gitops&bg_color=0F172A&title_color=2DD4BF&icon_color=F59E0B&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="AWS EKS GitOps Platform" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/trivediayush/golden-ami">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=trivediayush&repo=golden-ami&bg_color=0F172A&title_color=2DD4BF&icon_color=F59E0B&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="Golden-AMI AWS" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/trivediayush/Terraform-AWS-Setup">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=trivediayush&repo=Terraform-AWS-Setup&bg_color=0F172A&title_color=2DD4BF&icon_color=F59E0B&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="Terraform AWS Setup" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/trivediayush/devsecops-ci-pipeline">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=trivediayush&repo=devsecops-ci-pipeline&bg_color=0F172A&title_color=2DD4BF&icon_color=F59E0B&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="DevSecOps CI Pipeline" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/trivediayush/AWS-Cost-Analytics-and-FinOps-Dashboard">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=trivediayush&repo=AWS-Cost-Analytics-and-FinOps-Dashboard&bg_color=0F172A&title_color=2DD4BF&icon_color=F59E0B&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="AWS Cost Analytics & FinOps" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/trivediayush/fastapi-deploy-pipeline">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=trivediayush&repo=fastapi-deploy-pipeline&bg_color=0F172A&title_color=2DD4BF&icon_color=F59E0B&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="FastAPI Deployment Pipeline" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 </div>
 
 ---
-
-<div align="center">
-
-<table>
-  <tr>
-    <td width="55%" align="center" valign="top">
-      <h4>🏅 Certifications</h4>
-      <p>
-        Oracle Certified DevOps Professional<br />
-        Oracle Cloud Infrastructure Foundations Associate<br />
-        NPTEL Cloud Computing
-      </p>
-    </td>
-    <td width="45%" align="center" valign="top">
-      <h4>🎓 Education</h4>
-      <p>
-        <strong>B.Tech — Computer Science Engineering</strong><br />
-        Shri Vaishnav Vidyapeeth Vishwavidyalaya<br />
-        <code>2021 — 2025</code>
-      </p>
-    </td>
-  </tr>
-</table>
 
 </div>
 
