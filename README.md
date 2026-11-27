@@ -1,317 +1,182 @@
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D9488,50:0284C7,100:F59E0B&height=200&section=header&text=Ayush%20Trivedi&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=DevOps%20Engineer%20%C2%B7%20Cloud%20Infrastructure%20%C2%B7%20Kubernetes%20%C2%B7%20DevSecOps&descSize=15&descAlignY=62" width="100%" alt="Ayush Trivedi Banner" />
+</div>
 
-# Ayush Trivedi
+<div align="center">
+  <p>
+    DevOps Engineer working on cloud infrastructure, CI/CD automation, and containerized workloads across AWS and Azure.<br />
+    Focused on building reliable, repeatable deployments with Terraform, Kubernetes, and security-integrated pipelines.
+  </p>
 
-### DevOps Engineer · Cloud Infrastructure · Kubernetes · CI/CD
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=539BF5&center=true&vCenter=true&width=750&lines=AWS+%7C+Azure+%7C+Kubernetes;Terraform+%7C+Infrastructure+as+Code;CI%2FCD+%7C+DevSecOps+%7C+Cloud+Automation" alt="Technical stack animation" />
-
-<br>
-
-<a href="https://github.com/trivediayush">
-<img src="https://img.shields.io/badge/GitHub-trivediayush-181717?style=flat-square&logo=github&logoColor=white" />
-</a>
-
-<a href="https://linkedin.com/in/ayush-trivedi-in">
-<img src="https://img.shields.io/badge/LinkedIn-Ayush_Trivedi-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-</a>
-
+  <p>
+    <a href="https://devops.atrivedi.online/"><img src="https://img.shields.io/badge/DevOps_Cheatsheets-0D9488?style=for-the-badge&logo=readthedocs&logoColor=white" alt="DevOps Cheatsheets" /></a>
+    <a href="https://practice.atrivedi.online/"><img src="https://img.shields.io/badge/Practice_Platform-D97706?style=for-the-badge&logo=gnubash&logoColor=white" alt="Practice Platform" /></a>
+    <a href="https://linkedin.com/in/ayush-trivedi-in"><img src="https://img.shields.io/badge/LinkedIn-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://gitlab.com/ayushtrivedi890"><img src="https://img.shields.io/badge/GitLab-EA580C?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" /></a>
+    <a href="https://hub.docker.com/u/ayusht45cyber"><img src="https://img.shields.io/badge/Docker_Hub-0369A1?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Hub" /></a>
+  </p>
 </div>
 
 ---
-
-## About
-
-DevOps Engineer working across cloud infrastructure, Kubernetes, CI/CD, infrastructure as code, and DevSecOps.
-
-Experienced with AWS and Azure environments, containerized workloads, Kubernetes, CI/CD automation, infrastructure provisioning, security integration, and cloud infrastructure operations.
-
----
-
-## Tech Stack
-
-<table>
-<tr>
-<td align="center" width="25%">
-<h4>☁️ Cloud</h4>
-
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
-<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
-
-</td>
-
-<td align="center" width="25%">
-<h4>☸️ Containers</h4>
-
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white" />
-
-</td>
-
-<td align="center" width="25%">
-<h4>🏗️ Infrastructure as Code</h4>
-
-<img src="https://img.shields.io/badge/Terraform-623CE4?style=flat-square&logo=terraform&logoColor=white" />
-<img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" />
-
-</td>
-
-<td align="center" width="25%">
-<h4>⚙️ CI/CD</h4>
-
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-<img src="https://img.shields.io/badge/Azure_DevOps-0078D4?style=flat-square&logo=azuredevops&logoColor=white" />
-<img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" />
-
-</td>
-</tr>
-
-<tr>
-<td align="center" width="25%">
-<h4>🔐 DevSecOps</h4>
-
-<img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white" />
-<img src="https://img.shields.io/badge/SonarCloud-F3702A?style=flat-square&logo=sonarcloud&logoColor=white" />
-<img src="https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aquasecurity&logoColor=white" />
-<img src="https://img.shields.io/badge/Gitleaks-000000?style=flat-square&logo=github&logoColor=white" />
-
-</td>
-
-<td align="center" width="25%">
-<h4>📊 Observability</h4>
-
-<img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" />
-<img src="https://img.shields.io/badge/Azure_Monitor-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
-<img src="https://img.shields.io/badge/ELK_Stack-005571?style=flat-square&logo=elasticstack&logoColor=white" />
-
-</td>
-
-<td align="center" width="25%">
-<h4>💻 Scripting</h4>
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
-
-</td>
-
-<td align="center" width="25%">
-<h4>🔀 Version Control</h4>
-
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white" />
-
-</td>
-</tr>
-
-<tr>
-<td align="center" width="25%">
-<h4>🖥️ Operating Systems</h4>
-
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white" />
-
-</td>
-
-<td align="center" width="25%">
-<h4>☁️ AWS Services</h4>
-
-<img src="https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white" />
-<img src="https://img.shields.io/badge/EKS-FF9900?style=flat-square&logo=amazoneks&logoColor=white" />
-<img src="https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white" />
-<img src="https://img.shields.io/badge/IAM-DD344C?style=flat-square&logo=amazoniam&logoColor=white" />
-
-</td>
-
-<td align="center" width="25%">
-<h4>☁️ Azure Services</h4>
-
-<img src="https://img.shields.io/badge/AKS-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
-<img src="https://img.shields.io/badge/Azure_DevOps-0078D4?style=flat-square&logo=azuredevops&logoColor=white" />
-<img src="https://img.shields.io/badge/Azure_Monitor-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
-
-</td>
-
-<td align="center" width="25%">
-<h4>🌐 Deployment</h4>
-
-<img src="https://img.shields.io/badge/NGINX-009639?style=flat-square&logo=nginx&logoColor=white" />
-<img src="https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white" />
-
-</td>
-</tr>
-</table>
-
----
-
-## Feature Repositories
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ☸️ AWS EKS GitOps Microservices Platform
-
-**AWS · EKS · Kubernetes · Docker · Helm · GitOps · CI/CD · Observability**
-
-<a href="https://github.com/trivediayush/cloud-native-platform-gitops">
-<img src="https://img.shields.io/badge/View_Repository-539BF5?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🏗️ Terraform AWS Infrastructure
-
-**AWS · Terraform · IaC · Modular Infrastructure**
-
-<a href="https://github.com/trivediayush/Terraform-AWS-Setup">
-<img src="https://img.shields.io/badge/View_Repository-539BF5?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### ☁️ Golden-AMI AWS
-
-**AWS · AMI · Golden-AMI · CIS Level 1 · Trivy · Builder Pipeline**
-
-<a href="https://github.com/trivediayush/golden-ami">
-<img src="https://img.shields.io/badge/View_Repository-539BF5?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🔐 DevSecOps CI Pipeline
-
-**CI/CD · SonarCloud · Trivy · Gitleaks · Security Automation**
-
-<a href="https://github.com/trivediayush/devsecops-ci-pipeline">
-<img src="https://img.shields.io/badge/View_Repository-539BF5?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 💰 AWS Cost Analytics & FinOps Dashboard
-
-**AWS · Cost Analysis · FinOps · Cloud Optimization**
-
-<a href="https://github.com/trivediayush/AWS-Cost-Analytics-and-FinOps-Dashboard">
-<img src="https://img.shields.io/badge/View_Repository-539BF5?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🚀 FastAPI Deployment Pipeline
-
-**FastAPI · Docker · AWS EC2 · CI/CD · NGINX**
-
-<a href="https://github.com/trivediayush/fastapi-deploy-pipeline">
-<img src="https://img.shields.io/badge/View_Repository-539BF5?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-</tr>
-</table>
-
----
-
-## Technical Resource
 
 <div align="center">
 
-### 📚 DevOps Cheatsheets
+### Live Platforms
 
-A technical knowledge hub covering DevOps, Cloud, Kubernetes, SRE, Platform Engineering and DevSecOps.
-
-70+ topic-based cheatsheets, practical commands, concepts and interview preparation resources — from fundamentals to advanced engineering topics.
-
-<a href="https://devops.atrivedi.online/">
-<img src="https://img.shields.io/badge/Explore_DevOps_Cheatsheets-539BF5?style=for-the-badge&logo=readthedocs&logoColor=white" />
-</a>
-
-<br>
-
-**Linux · AWS · Azure · Docker · Kubernetes · Terraform · CI/CD · Observability · DevSecOps · AIOps**
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <br />
+      <h3>📚 DevOps Cheatsheets</h3>
+      <p>70+ structured technical guides, practical commands, and architecture references across Linux, AWS, Azure, Docker, Kubernetes, Terraform, CI/CD, and DevSecOps.</p>
+      <a href="https://devops.atrivedi.online/">
+        <img src="https://img.shields.io/badge/Open_devops.atrivedi.online-0D9488?style=flat-square&logo=googlechrome&logoColor=white" alt="DevOps Cheatsheets" />
+      </a>
+      <br /><br />
+    </td>
+    <td width="50%" align="center" valign="top">
+      <br />
+      <h3>🧪 DevOps Practice Platform</h3>
+      <p>Hands-on practice environment built around real-world DevOps, Cloud, and Kubernetes workflows, troubleshooting scenarios, and operational readiness.</p>
+      <a href="https://practice.atrivedi.online/">
+        <img src="https://img.shields.io/badge/Open_practice.atrivedi.online-D97706?style=flat-square&logo=googlechrome&logoColor=white" alt="Practice Platform" />
+      </a>
+      <br /><br />
+    </td>
+  </tr>
+</table>
 
 </div>
 
 ---
 
-## Certifications
+<div align="center">
 
-<p align="center">
+### Featured Work
 
-<a href="#">
-<img src="https://img.shields.io/badge/Oracle-Certified_DevOps_Professional-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle Certified DevOps Professional" />
-</a>
-
-<a href="#">
-<img src="https://img.shields.io/badge/Oracle-Cloud_Infrastructure_Foundations-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle Cloud Infrastructure Foundations Associate" />
-</a>
-
-<a href="#">
-<img src="https://img.shields.io/badge/NPTEL-Cloud_Computing-FF6F00?style=for-the-badge" alt="NPTEL Cloud Computing" />
-</a>
-
-</p>
-
----
-
-## Education
-
-<p align="center">
-
-<table align="center">
-<tr>
-<td align="center" width="100%">
-
-### 🎓 B.Tech — Computer Science Engineering
-
-**Shri Vaishnav Vidyapeeth Vishwavidyalaya**
-
-`2021 — 2025`
-
-</td>
-</tr>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/trivediayush/cloud-native-platform-gitops">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=trivediayush&repo=cloud-native-platform-gitops&bg_color=0F172A&title_color=2DD4BF&icon_color=F59E0B&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="AWS EKS GitOps Platform" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/trivediayush/golden-ami">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=trivediayush&repo=golden-ami&bg_color=0F172A&title_color=2DD4BF&icon_color=F59E0B&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="Golden-AMI AWS" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/trivediayush/Terraform-AWS-Setup">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=trivediayush&repo=Terraform-AWS-Setup&bg_color=0F172A&title_color=2DD4BF&icon_color=F59E0B&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="Terraform AWS Setup" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/trivediayush/devsecops-ci-pipeline">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=trivediayush&repo=devsecops-ci-pipeline&bg_color=0F172A&title_color=2DD4BF&icon_color=F59E0B&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="DevSecOps CI Pipeline" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/trivediayush/AWS-Cost-Analytics-and-FinOps-Dashboard">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=trivediayush&repo=AWS-Cost-Analytics-and-FinOps-Dashboard&bg_color=0F172A&title_color=2DD4BF&icon_color=F59E0B&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="AWS Cost Analytics & FinOps" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/trivediayush/fastapi-deploy-pipeline">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=trivediayush&repo=fastapi-deploy-pipeline&bg_color=0F172A&title_color=2DD4BF&icon_color=F59E0B&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="FastAPI Deployment Pipeline" />
+      </a>
+    </td>
+  </tr>
 </table>
 
-</p>
+</div>
 
 ---
 
-## Connect
+<div align="center">
 
-<p align="center">
+### Tools & Ecosystem
 
-<a href="https://linkedin.com/in/ayush-trivedi-in">
-<img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
+<br />
 
-<a href="https://github.com/trivediayush">
-<img src="https://img.shields.io/badge/GitHub-Projects_&_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-
-<a href="https://gitlab.com/ayushtrivedi890">
-<img src="https://img.shields.io/badge/GitLab-Repositories-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
-</a>
-
-<a href="https://hub.docker.com/u/ayusht45cyber">
-<img src="https://img.shields.io/badge/Docker_Hub-Container_Images-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Hub" />
-</a>
-
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/amazonwebservices/amazonwebservices-original.svg" height="44" alt="AWS" title="AWS" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="44" alt="Azure" title="Azure" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="44" alt="Kubernetes" title="Kubernetes" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="44" alt="Docker" title="Docker" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/helm/helm-original.svg" height="44" alt="Helm" title="Helm" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" height="44" alt="Terraform" title="Terraform" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" height="44" alt="Ansible" title="Ansible" />
 </p>
+
+<br />
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" height="44" alt="GitHub Actions" title="GitHub Actions" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuredevops/azuredevops-original.svg" height="44" alt="Azure DevOps" title="Azure DevOps" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" height="44" alt="Jenkins" title="Jenkins" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sonarqube/sonarqube-original.svg" height="44" alt="SonarQube" title="SonarQube" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/trivy/1904DA" height="44" alt="Trivy" title="Trivy" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="44" alt="NGINX" title="NGINX" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" height="44" alt="Grafana" title="Grafana" />
 </p>
+
+<br />
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/elasticsearch/elasticsearch-original.svg" height="44" alt="ELK Stack" title="ELK Stack" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="44" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="44" alt="Bash" title="Bash" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="44" alt="Git" title="Git" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" height="44" alt="GitLab" title="GitLab" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="44" alt="Linux" title="Linux" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows11/windows11-original.svg" height="44" alt="Windows" title="Windows" />
+</p>
+
+</div>
+
+---
+
+<div align="center">
+
+### GitHub Overview
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=trivediayush&show_icons=true&bg_color=0F172A&title_color=2DD4BF&icon_color=F59E0B&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="Ayush Trivedi GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=trivediayush&layout=compact&bg_color=0F172A&title_color=2DD4BF&text_color=E2E8F0&border_color=1E293B&border_radius=10" alt="Top Languages" />
+
+</div>
+
+---
+
+<div align="center">
+
+<table>
+  <tr>
+    <td width="55%" align="center" valign="top">
+      <h4>🏅 Certifications</h4>
+      <p>
+        Oracle Certified DevOps Professional<br />
+        Oracle Cloud Infrastructure Foundations Associate<br />
+        NPTEL Cloud Computing
+      </p>
+    </td>
+    <td width="45%" align="center" valign="top">
+      <h4>🎓 Education</h4>
+      <p>
+        <strong>B.Tech — Computer Science Engineering</strong><br />
+        Shri Vaishnav Vidyapeeth Vishwavidyalaya<br />
+        <code>2021 — 2025</code>
+      </p>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D9488,50:0284C7,100:F59E0B&height=100&section=footer" width="100%" alt="Footer" />
+</div>
