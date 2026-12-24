@@ -261,17 +261,6 @@
 
 <br />
 
-<table>
-  <tr>
-    <td width="55%" align="center">
-      <img height="158" src="https://github-readme-stats.vercel.app/api?username=trivediayush&show_icons=true&hide_rank=true&bg_color=161114&title_color=FF6B4A&icon_color=F59E0B&text_color=FAF5F2&border_color=3A2830&border_radius=12" alt="GitHub Stats" />
-    </td>
-    <td width="45%" align="center">
-      <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=trivediayush&layout=compact&langs_count=6&bg_color=161114&title_color=FF6B4A&text_color=FAF5F2&border_color=3A2830&border_radius=12" alt="Top Languages" />
-    </td>
-  </tr>
-</table>
-
 </div>
 
 ---
